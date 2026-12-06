@@ -10,7 +10,7 @@ Kumpulan proyek web, eksperimen kode, dan inisiatif komunitas yang kubuat.
 * [**Vue Todo List**](https://revo-lusi.github.io/vue-todo-list/) | `Vue + Tailwind CSS + Pinia`
 
 ## 💻 Kategori: HTML5 Canvas
-* [**Canvas Interactive Bubble Particles**](https://github.io) | `HTML5 Canvas + JavaScript`
+* [**Canvas Interactive Bubble Particles**](https://revo-lusi.github.io/canvas-interactive-bubble-particles/) | `HTML5 Canvas + JavaScript`
 
 ## Kategori: HTML + CSS + JS
 * [**Portofolio Revo Lusi**](https://revo-lusi.github.io/) | `HTML + CSS + JS (DOM)`
