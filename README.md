@@ -1,9 +1,8 @@
 # 🚀 Projects
 
-Kumpulan proyek web, eksperimen kode, dan inisiatif komunitas yang kubuat.
+Kumpulan proyek web, karya, dan inisiatif komunitas yang kubuat.
 
 > **Format:** Nama Project | Tech
-
 ---
 
 ## 💻 Kategori: MEVN Stack
@@ -12,12 +11,12 @@ Kumpulan proyek web, eksperimen kode, dan inisiatif komunitas yang kubuat.
 ## 💻 Kategori: HTML5 Canvas
 * [**Canvas Interactive Bubble Particles**](https://revo-lusi.github.io/canvas-interactive-bubble-particles/) | `HTML5 Canvas + JavaScript`
 
-## Kategori: HTML + CSS + JS
+## 💻Kategori: HTML + CSS + JS
 * [**Portofolio Revo Lusi**](https://revo-lusi.github.io/) | `HTML + CSS + JS (DOM)`
 
-## 💻 Komunitas & Gerakan
-* [**IPNEB (Ingin Pintar Namun Enggan Belajar)**](https://revo-lusi.github.io/ipneb/)
-* *dejomokisasi (segera menyusul)*
+## 🔥 Komunitas & Gerakan
+* [**IPNEB (Ingin Pintar Namun Enggan Belajar)**](https://revo-lusi.github.io/ipneb/) | `Vue + Tailwind CSS`
+* [**Dejomokisasi**](https://revo-lusi.github.io/dejomokisasi/) | `Vue + Tailwind CSS`
 
 ---
 
