@@ -10,6 +10,7 @@ Kumpulan proyek web, karya, dan inisiatif komunitas yang kubuat.
 
 ## 💻 Kategori: HTML5 Canvas
 * [**Canvas Interactive Bubble Particles**](https://revo-lusi.github.io/canvas-interactive-bubble-particles/) | `HTML5 Canvas + JavaScript`
+* [**Canvas Circle Collision**](https://revo-lusi.github.io/canvas-circle-collision/) | `HTML5 Canvas + JavaScript`
 
 ## 💻Kategori: HTML + CSS + JS
 * [**Portofolio Revo Lusi**](https://revo-lusi.github.io/) | `HTML + CSS + JS (DOM)`
