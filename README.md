@@ -11,7 +11,7 @@ Kumpulan proyek web, karya, dan inisiatif komunitas yang kubuat.
 ---
 
 ## 💻 Kategori: MEVN Stack
-* [**Vue Todo List *(6 Des 2026)***](https://revo-lusi.github.io/vue-todo-list/) | `Vue + Tailwind CSS + Pinia` | | ![waktu](https://img.shields.io/badge/6%20Des%202026-5555FF)
+* [**Vue Todo List**](https://revo-lusi.github.io/vue-todo-list/) | `Vue + Tailwind CSS + Pinia` | ![waktu](https://img.shields.io/badge/6%20Des%202026-5555FF)
 
 ## 💻 Kategori: HTML5 Canvas
 * [**Canvas Interactive Bubble Particles**](https://revo-lusi.github.io/canvas-interactive-bubble-particles/) | `HTML5 Canvas + JavaScript` | ![belajar](https://img.shields.io/badge/belajar-55FF55) | ![waktu](https://img.shields.io/badge/24%20Nov%202026-5555FF)
