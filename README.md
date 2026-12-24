@@ -16,6 +16,7 @@ Kumpulan proyek web, karya, dan inisiatif komunitas yang kubuat.
 ## 💻 Kategori: HTML5 Canvas
 * [**Canvas Interactive Bubble Particles**](https://revo-lusi.github.io/canvas-interactive-bubble-particles/) | `HTML5 Canvas + JavaScript` | ![belajar](https://img.shields.io/badge/belajar-55FF55) | ![waktu](https://img.shields.io/badge/24%20Nov%202026-5555FF)
 * [**Canvas Circle Collision**](https://revo-lusi.github.io/canvas-circle-collision/) | `HTML5 Canvas + JavaScript` | ![belajar](https://img.shields.io/badge/belajar-55FF55) | ![waktu](https://img.shields.io/badge/21%20Des%202026-5555FF)
+* [**Canvas Falling Ball Game**](https://revo-lusi.github.io/canvas-falling-ball-game/) | `HTML5 Canvas + JavaScript` | ![game](https://img.shields.io/badge/game-55AAFF) | ![waktu](https://img.shields.io/badge/24%20Des%202026-5555FF)
 
 ## 💻Kategori: HTML + CSS + JS
 * [**Portofolio Revo Lusi**](https://revo-lusi.github.io/) | `HTML + CSS + JS (DOM)`
